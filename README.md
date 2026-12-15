@@ -1,6 +1,6 @@
 # Tempest 2500 VR
 
-I put Tempest 2000 and the Jaguar Virtual Light Machine on the same 60 Hz clock. The web opens around you between levels and the light synth keeps going as you fly through. It runs on Steam Frame as a native ARM64 OpenXR app.
+I put Tempest 2000 and the Jaguar Virtual Light Machine on the same 60 Hz clock. The web opens around you between levels and the light synth keeps going as you fly through. It runs on Steam Frame as a native ARM64 OpenXR app. Sweep the motion-tracked right controller across the web to steer the claw.
 
 ## What you'll need
 
